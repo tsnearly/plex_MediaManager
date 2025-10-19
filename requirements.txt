@@ -1,0 +1,8 @@
+
+requests==2.32.5
+plexapi==4.15.16
+tautulli==4.6.7.2142
+humanfriendly==10.0
+friendlydateparser==0.2.4
+
+# Optional / development helpers (none pinned)
