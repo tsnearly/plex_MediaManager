@@ -45,9 +45,9 @@ plex_MediaManager/
 ├── requirements.txt         # Python dependencies
 ├── API_DOCUMENTATION.md     # Detailed API reference
 ├── test_specification.md    # Comprehensive testing strategy
-├── test_*.py               # Individual test modules (60+ test cases)
+├── test_*.py               # Individual test modules (203+ test cases across 14 modules)
 ├── test_runner.py          # Test execution framework
-├── generate_test_media.py  # Test data generation utility
+├── generate_test_media.py  # Generate actual media files to be used for simulated real-world testing
 └── test/                   # Test configuration and logs
     ├── config.ini          # Test environment configuration
     ├── purge-plex-media.zsh # Routine purge maintenance example script
